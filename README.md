@@ -5,7 +5,7 @@ A Claude Code skill for making Taglish animated story shorts, the JSK Studios wa
 ## Install
 
 1. Download this repository.
-2. Copy the `jsk-animation` folder into `~/.claude/skills/` (Windows: `%USERPROFILE%\\.claude\\skills\\`).
+2. Copy the `jsk-animation` folder into `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`).
 3. Restart Claude Code, then type `/jsk-animation`.
 
 ## Needs
